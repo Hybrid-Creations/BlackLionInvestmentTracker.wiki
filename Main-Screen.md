@@ -17,5 +17,6 @@
 - **Pending Investments:** This page is generated from anything you have bought, and then listed to sell at a later date. It will also show you what the item you posted is currently selling for if it is less than what you listed it as.
 
 - **Potential Investments:** This page is generated from anything you have bought, and what minimum price you would need to sell if for to make any money back.
-> [!Note]
+
+> [!NOTE]
 > This can be inaccurate in specific scenarios, the way GW2 calculates the Tax is 5% when listed, so that is consistent, however, the 10% when selling will actually fluctuate, because it is calculated based on the total sold in each transaction, so if your 250 stack sells in stacks of 1, or 20, or all at once, the tax is calculated differently.
